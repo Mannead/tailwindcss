@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <title>landing</title>
+</head>
+
+<body class="bg-white dark:bg-gray-900">
+    <!-- Dashboard-->
+    <header class="absolute inset-x-0 top-0 z-50">
+    <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8">
+      <div class="flex lg:flex-1">
+        <a href="#" class="-m-1.5 p-1.5">
+          <span class="sr-only">Your Company</span>
+          <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=cyan&shade=600" alt="" class="h-8 w-auto dark:hidden" />
+          <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=cyan&shade=500" alt="" class="h-8 w-auto not-dark:hidden" />
+        </a>
+      </div>
+      <div class="flex lg:hidden">
+        <button type="button" command="show-modal" commandfor="mobile-menu" class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700 dark:text-gray-200">
+          <span class="sr-only">Open main menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="hidden lg:flex lg:gap-x-12">
+        <a href="#" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Услуги</a>
+        <a href="#" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Чеклист</a>
+        <a href="#" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Сертификаты</a>
+        <a href="#" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Отзывы</a>
+        <a href="#" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Наша команда</a>
+        <a href="#" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Ответы</a>
+      </div>
+      <div class="hidden lg:flex lg:flex-1 lg:justify-end">
+        <a href="#" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Войти <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </nav>
+    <el-dialog>
+      <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
+        <div tabindex="0" class="fixed inset-0 focus:outline-none">
+          <el-dialog-panel class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 dark:bg-gray-900 dark:sm:ring-gray-100/10">
+            <div class="flex items-center justify-between">
+              <a href="#" class="-m-1.5 p-1.5">
+                <span class="sr-only">Your Company</span>
+                <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=cyan&shade=600" alt="" class="h-8 w-auto dark:hidden" />
+                <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=cyan&shade=500" alt="" class="h-8 w-auto not-dark:hidden" />
+              </a>
+              <button type="button" command="close" commandfor="mobile-menu" class="-m-2.5 rounded-md p-2.5 text-gray-700 dark:text-gray-200">
+                <span class="sr-only">Close menu</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+                  <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+            <div class="mt-6 flow-root">
+              <div class="-my-6 divide-y divide-gray-500/10 dark:divide-white/10">
+                <div class="space-y-2 py-6">
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Услуги</a>
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Чеклист</a>
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Сертификаты</a>
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Отзывы</a>/
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Наша команда</a>
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Ответы</a>
+                </div>
+                <div class="py-6">
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5">Войти</a>
+                </div>
+              </div>
+            </div>
+          </el-dialog-panel>
+        </div>
+      </dialog>
+    </el-dialog>
+  </header>
+  <main>
+                <!-- My content -->
+                <div class="bg-white dark:bg-gray-900 mb-40">
+
+
+                    <div class="relative isolate px-6 pt-14 lg:px-8">
+                        <div aria-hidden="true"
+                            class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80">
+                            <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
+                                class="relative left-[calc(50%-11rem)] aspect-1155/678 w-144.5 -translate-x-1/2 rotate-30 bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%-30rem)] sm:w-288.75">
+                            </div>
+                        </div><button id="themeBtn"
+                            class="absolute top-5 right-5 via-black px-3 mt-12 py-2 rounded-lg cursor-pointer">🌙</button>
+                        <div class="w-full max-h-full py-32 sm:py-48 lg:py-56">
+                            <div class="hidden sm:mb-8 sm:flex sm:justify-center">
+                            </div>
+                            <div class="text-center">
+                                <h1
+                                    class="text-5xl font-semibold tracking-tight text-balance text-gray-900 sm:text-7xl dark:text-white">
+                                    Премиальная чистота, в которую можно влюбиться.</h1>
+                                <p
+                                    class="mt-8 text-lg font-medium text-pretty text-gray-500 sm:text-xl/8 dark:text-gray-400">
+                                    Уборка квартир и офисов с контролем качества 99.7%. Только гипоаллергенные средства и протоколы HACCP.</p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+<!-- cards -->
+<div class="bg-white py-24 sm:py-32 dark:bg-gray-900">
+  <div class="mx-auto max-w-2xl px-6 lg:max-w-7xl lg:px-8">
+    <p class="mx-auto mt-2 max-w-lg text-center text-4xl font-semibold tracking-tight text-balance text-gray-950 sm:text-5xl dark:text-white">Работаем с объектами любой сложности</p>
+    <h2 class="text-center text-base/7 font-semibold text-cyan-600 dark:text-cyan-400">Фиксированная стоимость без скрытых комиссий.</h2>
+    
+    <div class="mt-10 grid gap-4 sm:mt-16 lg:grid-cols-3 lg:grid-rows-2">
+      <div class="relative lg:row-span-2 min-w-85">
+        <div class="absolute inset-px rounded-lg bg-white lg:rounded-l-4xl dark:bg-gray-800"></div>
+        <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] lg:rounded-l-[calc(2rem+1px)]">
+          <div class="px-8 pt-8 pb-3 sm:px-10 sm:pt-10 sm:pb-0">
+            <p class="mt-2 text-lg font-medium tracking-tight text-gray-950 max-lg:text-center dark:text-white">Премиум-уборка квартир</p>
+            <p class="mt-2 max-w-lg text-sm/6 text-gray-600 max-lg:text-center dark:text-gray-400"> Полная санация, мытье окон, чистка мягкой мебели паром.</p>
+            <p class="mt-2 max-w-lg text-sm/6 text-gray-600 max-lg:text-center dark:text-white"> Цена: от 4 990 ₽</p>
+          </div>
+          <div class="@container relative min-h-120 w-full grow max-lg:mx-auto max-lg:max-w-sm">
+            <div class="absolute inset-x-10 top-10 bottom-0 overflow-hidden rounded-t-[12cqw] border-gray-700 bg-gray-900 shadow-2xl dark:shadow-none dark:outline dark:outline-white/20">
+                <picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/image-1-400.webp 400w, img/image-1-800.webp 800w, img/image-1-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/image-1.jpg" alt="уборка квартир" class="size-full object-cover object-top"
+                            width="1200" height="800" loading="eager" decoding="async" fetchpriority="high">
+                    </picture>
+            </div>
+          </div>
+        </div>
+        <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-black/5 lg:rounded-l-4xl dark:outline-white/15"></div>
+      </div>
+
+
+      <div class="relative lg:row-span-2 min-w-85">
+        <div class="absolute inset-px rounded-lg bg-white max-lg:rounded-t-4xl dark:bg-gray-800"></div>
+        <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] lg:rounded-l-[calc(2rem+1px)]">
+          <div class="px-8 pt-8 sm:px-10 sm:pt-10">
+            <p class="mt-2 text-lg font-medium tracking-tight text-gray-950 max-lg:text-center dark:text-white">Executive-уборка офисов</p>
+            <p class="mt-2 max-w-lg text-sm/6 text-gray-600 max-lg:text-center dark:text-gray-400">Клининг после ремонта, полировка поверхностей, заправка кулеров.</p>
+            <p class="mt-2 max-w-lg text-sm/6 text-gray-600 max-lg:text-center dark:text-white"> Цена: от 7 900 ₽ / 100м²</p>
+          </div>
+          <div class="@container relative min-h-120 w-full grow max-lg:mx-auto max-lg:max-w-sm">
+            <div class="absolute inset-x-10 top-10 bottom-0 overflow-hidden rounded-t-[12cqw] border-gray-700 bg-gray-900 shadow-2xl dark:shadow-none dark:outline dark:outline-white/20">
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/image-2-400.webp 400w, img/image-2-800.webp 800w, img/image-2-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/image-2.jpg" alt="офисы" class="size-full object-cover object-top"
+                            width="1200" height="800" loading="eager" decoding="async" fetchpriority="high">
+                    </picture>
+            </div>
+          </div>
+        </div>
+        <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-black/5 max-lg:rounded-t-4xl dark:outline-white/15"></div>
+      </div>
+
+
+  
+<div class="relative lg:row-span-2 min-w-85">
+        <div class="absolute inset-px rounded-lg bg-white max-lg:rounded-b-4xl lg:rounded-r-4xl dark:bg-gray-800"></div>
+        <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] lg:rounded-l-[calc(2rem+1px)]">
+          <div class="px-8 pt-8 pb-3 sm:px-10 sm:pt-10 sm:pb-0">
+            <p class="mt-2 text-lg font-medium tracking-tight text-gray-950 max-lg:text-center dark:text-white">Химчистка мягкой мебели</p>
+            <p class="mt-2 max-w-lg text-sm/6 text-gray-600 max-lg:text-center dark:text-gray-400">Глубокая экстракционная чистка, удаление любых пятен.</p>
+            <p class="mt-2 max-w-lg text-sm/6 text-gray-600 max-lg:text-center dark:text-white">Цена: от 2 500 ₽ / кресло</p>
+          </div>
+          <div class="@container relative min-h-120 w-full grow max-lg:mx-auto max-lg:max-w-sm">
+            <div class="absolute inset-x-10 top-10 bottom-0 overflow-hidden rounded-t-[12cqw] border-gray-700 bg-gray-900 shadow-2xl dark:shadow-none dark:outline dark:outline-white/20">
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/image-3-400.webp 400w, img/image-3-800.webp 800w, img/image-3-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/image-3.jpg" alt="химчистка" class="size-full object-cover object-top"
+                            width="1200" height="800" loading="eager" decoding="async" fetchpriority="high">
+                    </picture>
+
+
+
+              
+            </div>
+          </div>
+        </div>
+        <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline max-lg:rounded-b-4xl lg:rounded-r-4xl outline-black/5 dark:outline-white/15"></div>
+      </div>
+
+
+
+
+
+
+
+</div>
+<!-- checklist -->
+<div class="overflow-hidden bg-white py-24 sm:py-32 dark:bg-gray-900">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
+      <div class="lg:pt-4 lg:pr-8">
+        <div class="lg:max-w-lg">
+          <p class="mt-2 text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl dark:text-white">Мы моем там, куда другие боятся заглянуть</p>
+          <p class="mt-6 text-lg/8 text-gray-700 dark:text-gray-300">Расширенный протокол уборки премиум-класса (40+ пунктов).</p>
+          <dl class="mt-10 max-w-xl space-y-8 text-base/7 text-gray-600 lg:max-w-none dark:text-gray-400">
+            <div class="relative pl-9">
+              <dt class="inline font-semibold text-gray-900 dark:text-white">
+                Дезинфекция
+              </dt>
+              <dd class="inline">пультов ДУ, клавиатур, дверных ручек.</dd>
+            </div>
+            <div class="relative pl-9">
+              <dt class="inline font-semibold text-gray-900 dark:text-white">
+                
+                Полировка
+              </dt>
+              <dd class="inline">всех зеркал и стекол без разводов (инструмент Karcher).</dd>
+            </div>
+            <div class="relative pl-9">
+              <dt class="inline font-semibold text-gray-900 dark:text-white">
+                
+                Обработка труднодоступных углов
+              </dt>
+              <dd class="inline">пылесосом с HEPA-фильтром.</dd>
+            </div>
+            <div class="relative pl-9">
+              <dt class="inline font-semibold text-gray-900 dark:text-white">
+                
+                Мойка радиаторов отопления
+              </dt>
+              <dd class="inline">и жалюзи (в базовом тарифе).</dd>
+            </div>
+            <div class="relative pl-9">
+              <dt class="inline font-semibold text-gray-900 dark:text-white">
+                
+                Смена постельного белья
+              </dt>
+              <dd class="inline">+ глажка (опционально).</dd>
+            </div>
+            <div class="relative pl-9">
+              <dt class="inline font-semibold text-gray-900 dark:text-white">
+                
+                Барботирование (чистка труб) раковин
+              </dt>
+              <dd class="inline">— убираем запахи.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/image-4-400.webp 400w, img/image-4-800.webp 800w, img/image-4-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/image-4.jpg" alt="чеклист" class="w-3xl max-w-none rounded-xl shadow-xl ring-1 ring-gray-400/10 sm:w-228 md:-ml-4 lg:-ml-0 ring-white/10"
+                            width="1200" height="800" loading="lazy" decoding="async">
+                    </picture>
+
+
+
+      
+    </div>
+  </div>
+</div>
+<!-- trustblock-->
+<div class="bg-white py-24 sm:py-32 dark:bg-gray-900">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl lg:text-center">
+      <p class="mt-2 text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl lg:text-balance dark:text-white">Ваша безопасность — наш приоритет №1</p>
+      <p class="mt-6 text-lg/8 text-gray-700 dark:text-gray-300"> Каждый сотрудник официально трудоустроен и несет полную материальную ответственность.</p>
+    </div>
+    <div class="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-4xl">
+      <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-10 lg:max-w-none lg:grid-cols-2 lg:gap-y-16">
+        <div class="relative pl-16">
+          <dt class="text-base/7 font-semibold text-gray-900 dark:text-white">
+            <div class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-cyan-600 dark:bg-cyan-500">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 text-white">
+                <path d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            Страховка ответственности
+          </dt>
+          <dd class="mt-2 text-base/7 text-gray-600 dark:text-gray-400">до 3 000 000 ₽ Сбера или АльфаСтрахование.</dd>
+        </div>
+        <div class="relative pl-16">
+          <dt class="text-base/7 font-semibold text-gray-900 dark:text-white">
+            <div class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-cyan-600 dark:bg-cyan-500">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 text-white">
+                <path d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            Сертификаты
+          </dt>
+          <dd class="mt-2 text-base/7 text-gray-600 dark:text-gray-400">ISO 19001 (система качества).</dd>
+        </div>
+        <div class="relative pl-16">
+          <dt class="text-base/7 font-semibold text-gray-900 dark:text-white">
+            <div class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-cyan-600 dark:bg-cyan-500">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 text-white">
+                <path d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            Санитарные книжки
+          </dt>
+          <dd class="mt-2 text-base/7 text-gray-600 dark:text-gray-400">у всего персонала.</dd>
+        </div>
+        
+      </dl>
+    </div>
+  </div>
+</div>
+<!-- reviews -->
+
+
+
+
+ <div class="bg-white py-24 sm:py-32 dark:bg-gray-900">
+  <div class="mx-auto max-w-2xl px-6 lg:max-w-7xl lg:px-8">
+    
+    
+    <h2 class="text-center text-base/7 font-semibold text-cyan-600 dark:text-cyan-400">
+      Реальные отзывы
+    </h2>
+    <p class="mx-auto mt-2 max-w-lg text-center text-4xl font-semibold tracking-tight text-balance text-gray-950 sm:text-5xl dark:text-white">
+      Доверие 1200+ семей и 45 компаний
+    </p>
+    <p class="mx-auto mt-4 max-w-xl text-center text-lg/7 text-gray-600 dark:text-gray-400">
+      Мы прикрепляем к каждому отчету фото «до/после». Посмотрите, как преображаются квартиры и офисы после нашей работы.
+    </p>
+
+    <div class="mt-10 grid gap-4 sm:mt-16 lg:grid-cols-3 lg:grid-rows-2">
+      
+      <!-- 1 card -->
+      <div class="relative lg:row-span-2">
+        <div class="absolute inset-px rounded-lg bg-white lg:rounded-l-4xl dark:bg-gray-800"></div>
+        <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] lg:rounded-l-[calc(2rem+1px)]">
+          
+          
+          <div class="px-8 pt-8 pb-3 sm:px-10 sm:pt-10 sm:pb-0">
+            <div class="flex items-center gap-1 text-yellow-400">
+              ★★★★★
+            </div>
+            <p class="mt-4 text-lg font-medium tracking-tight text-gray-950 dark:text-white">
+              "Спасли паркет после потопа"
+            </p>
+            <p class="mt-2 text-sm/6 text-gray-600 dark:text-gray-400">
+              Заказывал клининг после того, как затопили соседи. Ребята вывезли воду, просушили стены и отмыли полы до блеска. Паркет, который я уже хотел менять, — как новый! Отдельное спасибо за оперативность (выехали за 2 часа).
+            </p>
+            <div class="mt-4 flex items-center gap-3 border-t border-gray-100 pt-4 dark:border-gray-700">
+              <div class="h-10 w-10 rounded-full bg-gray-200 bg-cover bg-center dark:bg-gray-600" style="background-image: url('https://randomuser.me/api/portraits/men/32.jpg')"></div>
+              <div>
+                <p class="text-sm font-semibold text-gray-900 dark:text-white">Артем К.</p>
+                <p class="text-xs text-gray-500 dark:text-gray-400">ЖК «Садовые кварталы»</p>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="@container relative min-h-120 w-full grow max-lg:mx-auto max-lg:max-w-sm">
+            <div class="absolute inset-x-6 top-6 bottom-0 overflow-hidden rounded-t-2xl border-2 border-white shadow-2xl dark:border-gray-700">
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/image-5-400.webp 400w, img/image-5-800.webp 800w, img/image-5-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/image-5.jpg" alt="потоп" class="size-full object-cover object-center"
+                            width="1200" height="800" loading="lazy" decoding="async">
+                    </picture>
+              <div class="absolute bottom-3 left-3 rounded-md bg-black/60 px-2 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                После клининга
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-black/5 lg:rounded-l-4xl dark:outline-white/15"></div>
+      </div>
+
+      <!-- 2 card -->
+      <div class="relative max-lg:row-start-1">
+        <div class="absolute inset-px rounded-lg bg-white max-lg:rounded-t-4xl dark:bg-gray-800"></div>
+        <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] max-lg:rounded-t-[calc(2rem+1px)]">
+          <div class="px-8 pt-8 sm:px-10 sm:pt-10">
+            <div class="flex items-center gap-1 text-yellow-400">
+              ★★★★★
+            </div>
+            <p class="mt-2 text-lg font-medium tracking-tight text-gray-950 max-lg:text-center dark:text-white">
+              Отмыли духовку, которую я считала безнадежной
+            </p>
+            <p class="mt-2 text-sm/6 text-gray-600 max-lg:text-center dark:text-gray-400">
+              Честно, думала, что духовку уже не отмыть. Приехали, применили пар и специальный состав. Теперь она сияет как в день покупки. Плюс ко всему — идеально вымыли окна и плитку на фартуке.
+            </p>
+            <div class="mt-4 flex items-center justify-between max-lg:flex-col max-lg:gap-3">
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-full bg-cover bg-center" style="background-image: url('img/kitch2.jpg')"></div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-900 dark:text-white">Елена В.</p>
+                  <p class="text-xs text-gray-500">Владелец апартаментов</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="flex flex-1 items-center justify-center px-8 max-lg:pt-10 max-lg:pb-12 sm:px-15 lg:pb-4">
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/kitch-400.webp 400w, img/kitch-800.webp 800w, img/kitch-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/kitch.jpg" alt="Абстрактный постер" class="w-full rounded-lg shadow-md max-lg:max-w-xs"
+                            width="1200" height="800" loading="lazy" decoding="async">
+                    </picture>
+
+
+            
+          </div>
+        </div>
+        <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-black/5 max-lg:rounded-t-4xl dark:outline-white/15"></div>
+      </div>
+
+      <!-- 3 card -->
+      <div class="relative max-lg:row-start-3 lg:col-start-2 lg:row-start-2">
+        <div class="absolute inset-px rounded-lg bg-white dark:bg-gray-800"></div>
+        <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)]">
+          <div class="px-8 pt-8 sm:px-10 sm:pt-10">
+            <div class="flex items-center gap-1 text-yellow-400">
+              ★★★★★
+            </div>
+            <p class="mt-2 text-lg font-medium tracking-tight text-gray-950 max-lg:text-center dark:text-white">
+              Офис блестит, сотрудники счастливы
+            </p>
+            <p class="mt-2 text-sm/6 text-gray-600 max-lg:text-center dark:text-gray-400">
+              Убирают бесшумно, быстро и очень тщательно. Заметили, что даже клавиатуры и мышки протерли антисептиком. После их прихода в офисе реально дышится легче.
+            </p>
+            <div class="mt-4 flex items-center gap-3">
+              <div class="h-10 w-10 rounded-full bg-cover bg-center" style="background-image: url('img/max.jpg')"></div>
+              <div>
+                <p class="text-sm font-semibold text-gray-900 dark:text-white">Максим Г.</p>
+                <p class="text-xs text-gray-500">CEO, Digital-агентство</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-1 items-center justify-center px-8 max-lg:pt-10 max-lg:pb-12 sm:px-15 lg:pb-4">
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/office-400.webp 400w, img/office-800.webp 800w, img/office-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/office.jpg" alt="Абстрактный постер" class="h-[min(152px,40cqw)] w-full rounded-lg object-cover shadow-sm"
+                            width="1200" height="800" loading="lazy" decoding="async">
+                    </picture>
+
+
+
+            
+          </div>
+        </div>
+        <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-black/5 dark:outline-white/15"></div>
+      </div>
+
+      <!-- 4 card -->
+      <div class="relative lg:row-span-2">
+        <div class="absolute inset-px rounded-lg bg-white max-lg:rounded-b-4xl lg:rounded-r-4xl dark:bg-gray-800"></div>
+        <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] max-lg:rounded-b-[calc(2rem+1px)] lg:rounded-r-[calc(2rem+1px)]">
+          
+          <div class="px-8 pt-8 pb-3 sm:px-10 sm:pt-10 sm:pb-0">
+            <div class="flex items-center gap-1 text-yellow-400">
+              ★★★★★
+            </div>
+            <p class="mt-4 text-lg font-medium tracking-tight text-gray-950 dark:text-white">
+              "Наконец-то не стыдно пригласить родителей"
+            </p>
+            <p class="mt-2 text-sm/6 text-gray-600 dark:text-gray-400">
+              Убирали двушку 4 часа. Вымыли люстру, почистили швы на диване, даже холодильник внутри разморозили и отмыли. Я вернулась с работы — и не узнала квартиру. Теперь заказываю раз в месяц.
+            </p>
+            <div class="mt-4 flex items-center gap-3 border-t border-gray-100 pt-4 dark:border-gray-700">
+              <div class="h-10 w-10 rounded-full bg-cover bg-center" style="background-image: url('img/image-7.jpg')"></div>
+              <div>
+                <p class="text-sm font-semibold text-gray-900 dark:text-white">Алина С.</p>
+                <p class="text-xs text-gray-500 dark:text-gray-400">Мама двоих детей, ЖК «Новинский»</p>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="relative min-h-120 w-full grow">
+            <div class="absolute top-6 right-6 bottom-0 left-6 overflow-hidden rounded-t-2xl bg-gray-900 shadow-2xl outline outline-white/10 dark:bg-gray-900/60">
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/image-6-400.webp 400w, img/image-6-800.webp 800w, img/image-6-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/image-6.jpg" alt="Абстрактный постер" class="size-full object-cover object-center"
+                            width="1200" height="800" loading="lazy" decoding="async">
+                    </picture>
+
+
+
+
+              
+              <div class="absolute bottom-3 right-3 rounded-md bg-black/50 px-3 py-1 text-xs text-white backdrop-blur-sm">
+                Реальное фото клиента
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-black/5 max-lg:rounded-b-4xl lg:rounded-r-4xl dark:outline-white/15"></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- our team -->
+<div class="bg-white py-24 sm:py-32 dark:bg-gray-900">
+  <div class="mx-auto grid max-w-7xl gap-20 px-6 lg:px-8 xl:grid-cols-3">
+    <div class="max-w-xl">
+      <h2 class="text-3xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-4xl dark:text-white">Кто наведет порядок в вашем доме?</h2>
+      <p class="mt-6 text-lg/8 text-gray-600 dark:text-gray-400">Профильеры (менеджеры по уборке) с опытом работы в гостиницах 5*.</p>
+    </div>
+    <ul role="list" class="grid gap-x-8 gap-y-12 sm:grid-cols-2 sm:gap-y-16 xl:col-span-2">
+      <li>
+        <div class="flex items-center gap-x-6">
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/anna-400.webp 400w, img/anna-800.webp 800w, img/anna-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/anna.jpg" alt="аня" class="size-16 rounded-full outline-1 -outline-offset-1 outline-black/5 dark:outline-white/10"
+                            width="1200" height="800" loading="lazy" decoding="async">
+                    </picture>
+          <div>
+            <h3 class="text-base/7 font-semibold tracking-tight text-gray-900 dark:text-white">Анна Петрова</h3>
+            <p class="text-sm/6 font-semibold text-cyan-600 dark:text-cyan-400">Технолог уборки</p>
+          </div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center gap-x-6">
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/dmitriy-400.webp 400w, img/dmitriy-800.webp 800w, img/dmitriy-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/dmitriy.jpg" alt="дима" class="size-16 rounded-full outline-1 -outline-offset-1 outline-black/5 dark:outline-white/10"
+                            width="1200" height="800" loading="lazy" decoding="async">
+                    </picture>
+
+
+          
+          <div>
+            <h3 class="text-base/7 font-semibold tracking-tight text-gray-900 dark:text-white">Дмитрий Волков</h3>
+            <p class="text-sm/6 font-semibold text-cyan-800 dark:text-cyan-400">Эксперт по химчистке</p>
+          </div>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center gap-x-6">
+<picture>
+                        <!-- Современные браузеры 97%: адаптивный webp-->
+                        <source type="image/webp"
+                            srcset="img/michael-400.webp 400w, img/michael-800.webp 800w, img/michael-1200.webp 1200w"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024) 50vw, 400px">
+
+                        <!-- Старые браузеры: один jpg-->
+                        <img src="img/michael.jpg" alt="миша" class="size-16 rounded-full outline-1 -outline-offset-1 outline-black/5 dark:outline-white/10"
+                            width="1200" height="800" loading="lazy" decoding="async">
+                    </picture>
+          <div>
+            <h3 class="text-base/7 font-semibold tracking-tight text-gray-900 dark:text-white">Михаил Сокол</h3>
+            <p class="text-sm/6 font-semibold text-cyan-600 dark:text-cyan-400">Контроль качества</p>
+          </div>
+        </div>
+      </li>
+      <li>
+        
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- answers -->
+ <div class="bg-white py-24 sm:py-32 dark:bg-gray-900">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="max-w-xl mb-10">
+      <h2 class="text-3xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-4xl dark:text-white">Работаем честно, отвечаем деньгами
+
+</h2>
+      <p class="mt-6 text-lg/8 text-gray-600 dark:text-gray-400">Развеиваем мифы о клининге.</p>
+    </div>
+    <dl class="grid grid-cols-1 gap-x-8 gap-y-16 text-center lg:grid-cols-3">
+      <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+        <dt class="text-base/7 text-gray-600 dark:text-gray-400">Перед уборкой мы составляем акт приема-передачи ценностей (если нужно) и снимаем видеообзор квартиры. Каждый сотрудник прошел полиграф (детектор лжи) при приеме на работу.</dt>
+        <dd class="order-first text-3xl font-semibold tracking-tight text-gray-900 sm:text-2xl dark:text-white">А вдруг пропадут украшения или деньги?</dd>
+      </div>
+      <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+        <dt class="text-base/7 text-gray-600 dark:text-gray-400">Наша страховка покрывает случайную порчу имущества. Мы не бегаем от ответственности — чиним или покупаем новый аналог.</dt>
+        <dd class="order-first text-3xl font-semibold tracking-tight text-gray-900 sm:text-2xl dark:text-white">Что если вы что-то разобьете?</dd>
+      </div>
+      <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+        <dt class="text-base/7 text-gray-600 dark:text-gray-400">Мы вышлем вам видео 30 секунд "До/После" в Telegram и фотоотчет из 25 точек контроля. Въезд клинера в квартиру фиксируется через систему "Честный знак".</dt>
+        <dd class="order-first text-3xl font-semibold tracking-tight text-gray-900 sm:text-2xl dark:text-white"> Как вы контролируете качество, если меня нет дома?</dd>
+      </div>
+    </dl>
+  </div>
+</div>
+</main>
+<footer class="bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-6 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+                <!-- О компании -->
+                <div>
+                    <h3 class="text-2xl font-bold dark:text-white mb-6">
+                        Magazinchik
+                    </h3>
+
+                    <p class="leading-8 text-gray-400 max-w-sm">
+                        Интернет-магазин фотообоев с доставкой по всей России.
+                        Печатаем на премиум-бумаге с высокой цветопередачей.
+                        Искусство в каждой детали.
+                    </p>
+                </div>
+
+                <!-- Навигация -->
+                <div>
+                    <h3 class="text-2xl font-bold dark:text-white mb-6">
+                        Навигация
+                    </h3>
+
+                    <nav class="flex flex-col gap-4">
+                        <a href="#" class="hover:text-black transition-colors text-gray-400 dark:text-white">
+                            Каталог
+                        </a>
+
+                        <a href="#" class="hover:text-black transition-colors text-gray-400 dark:text-white">
+                            О компании
+                        </a>
+
+                        <a href="#" class="hover:text-black transition-colors text-gray-400 dark:text-white">
+                            Доставка и оплата
+                        </a>
+
+                        <a href="#" class="hover:text-black transition-colors text-gray-400 dark:text-white dark:hover:text-white">
+                            Контакты
+                        </a>
+                    </nav>
+                </div>
+
+                <!-- Контакты -->
+                <div>
+                    <h3 class="text-2xl font-bold dark:text-white mb-6">
+                        Свяжитесь с нами
+                    </h3>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span>📧</span>
+                            <a href="mailto:hello@pixel-treasures.ru" class="hover:text-black transition-colors text-gray-400 dark:text-white">
+                                hello@pixel-treasures.ru
+                            </a>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <span>📞</span>
+                            <a href="tel:+78001234567" class="hover:text-black transition-colors text-gray-400 dark:text-white">
+                                8 (800) 123-45-67
+                            </a>
+                        </div>
+
+                        <div class="flex items-center gap-3 text-gray-400 dark:text-white">
+                            <span>🕒</span>
+                            <span>Пн–Пт: 10:00-19:00</span>
+                        </div>
+                    </div>
+
+                    <!-- Соцсети -->
+                    <div class="flex gap-3 mt-5">
+                        <a href="#"
+                            class="flex h-12 w-12 items-center justify-center rounded-full bg-slate-800 hover:bg-slate-700">
+                            <img src="/img/telegram-svgrepo-com.svg" alt="Telegram" class="h-6 w-6 invert">
+                        </a>
+
+                        <a href="#"
+                            class="flex h-12 w-12 items-center justify-center rounded-full bg-slate-800 hover:bg-slate-700">
+                            <img src="/img/vk-svgrepo-com.svg" alt="VK" class="h-6 w-6 invert">
+                        </a>
+
+                        <a href="#"
+                            class="flex h-12 w-12 items-center justify-center rounded-full bg-slate-800 hover:bg-slate-700">
+                            <img src="/img/pinterest-180-svgrepo-com.svg" alt="Pinterest" class="h-6 w-6 invert">
+                        </a>
+
+                        <a href="#"
+                            class="flex h-12 w-12 items-center justify-center rounded-full bg-slate-800 hover:bg-slate-700">
+                            <img src="/img/youtube-168-svgrepo-com.svg" alt="YouTube" class="h-6 w-6 invert">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Разделитель -->
+            <div class="border-t border-slate-800 mt-14 pt-8">
+                <div class="flex flex-col lg:flex-row justify-between items-center gap-4">
+                    <p class="text-gray-400">
+                        © 2026 <span class="hover:text-black transition-colors text-gray-400 dark:text-white cursor-pointer">Magazinchik</span>.
+                        Все права защищены.
+                    </p>
+
+                    <div class="flex flex-wrap gap-8">
+                        <a href="#" class="hover:text-black transition-colors text-gray-400 dark:text-white">
+                            Политика конфиденциальности
+                        </a>
+
+                        <a href="#" class="hover:text-black transition-colors text-gray-400 dark:text-white">
+                            Условия использования
+                        </a>
+
+                        <a href="#" class="hover:text-black transition-colors text-gray-400 dark:text-white">
+                            Карта сайта
+                        </a>
+                    </div>
+                </div>
+
+                <p class="text-center text-sm text-slate-500 mt-8">
+                    Учебный проект по оптимизации веб-приложений. Разработчик — Артём Панкратов
+                </p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+    <script>
+        document.getElementById("themeBtn").onclick = () => {
+            document.documentElement.classList.toggle("dark");
+            console.log(document.documentElement.className);
+        };
+    </script>
+</body>
+
+</html>
